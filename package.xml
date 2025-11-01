@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package>
+    <name>git-practice</name>
+    <version>1.0.0</version>
+    <description>A practice repository for Git operations.</description>
+    <author>tsrsf</author>
+    <license>MIT</license>
+</package>
